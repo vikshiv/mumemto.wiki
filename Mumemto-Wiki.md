@@ -7,3 +7,5 @@ Mumemto is a tool for analyzing pangenome sequence collections.
 This wiki details installation, usage, and examples of using Mumemto to analyze and visualize pangenomes.
 
 The main repo can be found here: https://github.com/vikshiv/mumemto
+
+If you have any questions that aren't covered in this wiki, please submit a github issue or email me at vshivak1 [at] jhu.edu.
