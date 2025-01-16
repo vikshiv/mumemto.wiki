@@ -1,13 +1,14 @@
 Mumemto currently has three subcommands, representing downstream analyses. See details below for each module.
 
-By default, `mumemto` runs the main match finding algorithm. Passing in a module name as the first argument runs that specific module. As such `mumemto -h` shows flags relevant to the main algorithm (see [[Command Line Parameters|Command-Line-Parameters.md]]).
+By default, `mumemto` runs the main match finding algorithm. Passing in a module name as the first argument runs that specific module. As such `mumemto -h` shows flags relevant to the main algorithm (see [[Command Line Parameters|Command-Line-Parameters]]).
 
 ## Visualization
 `mumemto viz` runs the visualization module. Passing in the output prefix of a `mumemto` run will run a multi-MUM synteny visualization:
 ```sh
 mumemto viz -i <output-prefix> -o plot.png
 ``` 
-Currently this only works for multi-MUMs and partial multi-MUMs. 
+> [!NOTE]
+> Currently visualization only works for multi-MUMs and partial multi-MUMs. 
 
 Use `mumemto viz -h` for customizable flags. 
 
@@ -31,7 +32,10 @@ mumemto coverage -i <output-prefix>
 This outputs a coverage (as a percentage of sequence length) of _non-overlapping_ multi-MUMs. i.e. a position covered by multiple multi-MUMs is counted only once.
 
 ## Inversions
-Mumemto can also identify large inversion polymorphisms present in the dataset using multi-MUM blocks. This is accomplished by identifying collinear blocks of multi-MUMs that are in reverse order on the opposite strand. Inversions are reported when present _**relative to the first sequence**_. In this case, the first sequence is treated as a reference, and inversions are defined relative to the reference.
+Mumemto can also identify large inversion polymorphisms present in the dataset using multi-MUM blocks. This is accomplished by identifying collinear blocks of multi-MUMs that are in reverse order on the opposite strand. 
+
+> [!NOTE]
+> Inversions are reported when present _**relative to the first sequence**_. In this case, the first sequence is treated as a reference, and inversions are defined relative to the reference.
 
 ```sh
 mumemto inversion -i <output-prefix>
