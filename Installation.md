@@ -1,5 +1,3 @@
-# Installing Mumemto
-
 There are a few options to install Mumemto, detailed below.
 
 ## 1. Using bioconda

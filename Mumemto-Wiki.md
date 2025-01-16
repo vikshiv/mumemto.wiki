@@ -10,11 +10,11 @@ The main repo can be found here: https://github.com/vikshiv/mumemto
 
 If you have any questions that aren't covered in this wiki, please submit a github issue or email me at vshivak1 [at] jhu.edu.
 
-## Table of Contents
+### Table of Contents
 
 * [[Installation|Installation]]
 * [[Quick Start|Quick-Start]]
 * [[Usage|Command-Line-Parameters]]
-* [[Input and Output formats|Input-and-Output-formats]]
+* [[Input and Output formats|Input-and-Output-files]]
 * [[Downstream Modules|Subcommands]]
 * [[FAQ|FAQ]]
