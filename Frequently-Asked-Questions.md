@@ -1,13 +1,13 @@
 <img src="https://raw.githubusercontent.com/vikshiv/mumemto/refs/heads/main/img/polaroid_tattoo.png" alt="logo" width="290" align="left" style="padding-right: 20px"/>
-
-## How do I run mumemto?
+<div id="user-content-toc"><summary><h2>How do I run mumemto?</h2></summary></div>
+ 
 To get started, pass in sequences as position arguments:
 ```sh
 mumemto seq1.fa seq2.fa seq3.fa
 ```
 This will find multi-MUMs across all sequences. These can be visualized with `mumemto viz`.
 
-## How do I visualize mumemto output?
+<div id="user-content-toc"><summary><h2>How do I visualize mumemto output?</h2></summary></div>
 To visualize mumemto output, run `mumemto viz` with the output prefix:
 ```sh
 mumemto viz -i <output-prefix> -o plot.png
