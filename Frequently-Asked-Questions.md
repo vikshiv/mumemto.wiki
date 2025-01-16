@@ -33,7 +33,7 @@ multi-MUMs (multiple Maximal Unique Matches) are matches that occur exactly once
 The synteny plots show matching regions between sequences. The x-axis represents genomic position, with each horizontal line representing an input sequence (defined by the order in `*.lengths`). Connected shaded regions indicate exact sequence matches or syntenics regions. Green regions are inverted. Large, empty regions generally indicate repetitive regions (where the "uniqueness" proprty of multi-MUMs is broken). However, gaps in individual sequences may indicate structural variations (i.e. indels) or unique regions. 
 
 ## What are collinear blocks?
-Collinear blocks are consecutive multi-MUMs that appear in the same order across sequences. By default, the visualization module groups these into blocks to reduce rendering overhead. This can be disabled with the `--no-coll-block` flag (see [[Visualization|Subcommands#Visualization]].
+Collinear blocks are consecutive multi-MUMs that appear in the same order across sequences. By default, the visualization module groups these into blocks to reduce rendering overhead. This can be disabled with the `--no-coll-block` flag (see [[Visualization|Subcommands#Visualization]]).
 
 ## Why is it called mumemto?
 Mumemto is a reference to the excellent film Memento, by Christopher Nolan. Although we spell it "mumemto" (as in "MUM and MEM TOol"), it should be pronounced like memento, as in the film name. We hope this software name is memorable.
