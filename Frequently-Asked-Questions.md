@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/vikshiv/mumemto/refs/heads/main/img/polaroid_tattoo.png" alt="logo" width="290" align="left" style="padding-right: 20px"/>
+<img src="https://raw.githubusercontent.com/vikshiv/mumemto/refs/heads/main/img/polaroid_tattoo.png" alt="logo" width="350" align="left" style="padding-right: 20px"/>
 <div id="user-content-toc"><summary><h2>How do I run mumemto?</h2></summary></div>
  
 To get started, pass in sequences as position arguments:
@@ -8,11 +8,12 @@ mumemto seq1.fa seq2.fa seq3.fa
 This will find multi-MUMs across all sequences. These can be visualized with `mumemto viz`.
 
 <div id="user-content-toc"><summary><h2>How do I visualize mumemto output?</h2></summary></div>
-To visualize mumemto output, run `mumemto viz` with the output prefix:
+
+To visualize mumemto output, run `mumemto viz` with the output prefix (with the optional `--interactive` flag):
 ```sh
 mumemto viz -i <output-prefix> -o plot.png
 ```
-Alternatively, an interactive plot can be generated with the `--interactive` flag.
+
 
 ## Does mumemto work for inter-species datasets?
 Mumemto is optimized for intra-species datasets, where the sequences are closely related. Due to prefix-free parsing, closely related sequences (e.g. pangenomes) are memory efficient to compute. Inter-species datasets can be passed into mumemto, however it may be slower and more memory-intensive for large genomes (e.g. multiple mammalian genomes). This is not an issue for small, interspecific bacterial genome collections. 
