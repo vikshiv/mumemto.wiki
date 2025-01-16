@@ -6,7 +6,7 @@ git clone https://github.com/vshiv18/mumemto
 pip install .
 
 # OR install from bioconda
-# conda install -c bioconda mumemto
+conda install -c bioconda mumemto
 ```
 See [[Installation|Installation]] for more details.
 
