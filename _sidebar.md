@@ -2,6 +2,6 @@
 # [[Installation|Installation]]
 # [[Quick Start|Quick-Start]]
 # [[Usage|Command-Line-Parameters]]
-# [[Input and Output formats|Input-and-Output-formats]]
+# [[Input and Output formats|Input-and-Output-files]]
 # [[Downstream Modules|Subcommands]]
 # [[FAQ|FAQ]]
