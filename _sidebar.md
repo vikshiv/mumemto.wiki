@@ -4,4 +4,4 @@
 # [[Usage|Command-Line-Parameters]]
 # [[Input and Output formats|Input-and-Output-files]]
 # [[Downstream Modules|Subcommands]]
-# [[FAQ|FAQ]]
+# [[FAQ|Frequently-Asked-Questions]]
