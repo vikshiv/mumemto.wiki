@@ -9,3 +9,12 @@ This wiki details installation, usage, and examples of using Mumemto to analyze 
 The main repo can be found here: https://github.com/vikshiv/mumemto
 
 If you have any questions that aren't covered in this wiki, please submit a github issue or email me at vshivak1 [at] jhu.edu.
+
+## Table of Contents
+
+* [Installation](Installation.md)
+* [Quick Start](Quick-Start.md)
+* [Usage](Command-Line-Parameters.md)
+* [Input and Output formats](Input-and-Output-formats.md)
+* [Downstream Modules](Subcommands.md)
+* [FAQ](FAQ.md)
