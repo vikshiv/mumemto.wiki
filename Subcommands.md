@@ -1,6 +1,6 @@
 Mumemto currently has three subcommands, representing downstream analyses. See details below for each module.
 
-By default, `mumemto` runs the main match finding algorithm. Passing in a module name as the first argument runs that specific module. As such `mumemto -h` shows flags relevant to the main algorithm (see [Command Line Parameters](Command-Line-Parameters.md)).
+By default, `mumemto` runs the main match finding algorithm. Passing in a module name as the first argument runs that specific module. As such `mumemto -h` shows flags relevant to the main algorithm (see [[Command Line Parameters|Command-Line-Parameters.md]]).
 
 ## Visualization
 `mumemto viz` runs the visualization module. Passing in the output prefix of a `mumemto` run will run a multi-MUM synteny visualization:

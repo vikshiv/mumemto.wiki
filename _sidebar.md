@@ -1,7 +1,7 @@
-* [Home](Mumemto-Wiki.md)
-* [Installation](Installation.md)
-* [Quick Start](Quick-Start.md)
-* [Usage](Command-Line-Parameters.md)
-* [Input and Output formats](Input-and-Output-formats.md)
-* [Downstream Modules](Subcommands.md)
-* [FAQ](FAQ.md)
+* [[Home|Mumemto-Wiki.md]]
+* [[Installation|Installation.md]]
+* [[Quick Start|Quick-Start.md]]
+* [[Usage|Command-Line-Parameters.md]]
+* [[Input and Output formats|Input-and-Output-formats.md]]
+* [[Downstream Modules|Subcommands.md]]
+* [[FAQ|FAQ.md]]

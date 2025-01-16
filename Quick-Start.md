@@ -10,7 +10,7 @@ pip install .
 # OR install from bioconda
 # conda install -c bioconda mumemto
 ```
-See [Installation](Installation.md) for more details.
+See [[Installation|Installation.md]] for more details.
 
 ## Running Mumemto
 The basic command to run mumemto is
@@ -22,7 +22,7 @@ This will pass in the specified FASTA files and build three output files startin
 - `prefix.mums`: the location of multi-MUMs across all the input sequences
 - `prefix.lengths`: a list of input file paths and the length of each sequence
 
-See [Input and Output files](Input-and-Output-files.md) for more information on the input and output formats.
+See [[Input and Output formats|Input-and-Output-formats.md]] for more information on the input and output formats.
 
 A full list of subcommands is available by running `mumemto` without any additional parameters, and additional parameters for the main mumemto command are available with `mumemto -h`. Additionally, see the relevant wiki pages for more information.
 
@@ -31,5 +31,5 @@ The `viz` module can visualize multi-MUM synteny blocks from the output of `mume
 ```sh
 mumemto viz -i <output-prefix>
 ```
-See [Visualization](Visualization.md) for more usage information.
+See [[Visualization|Visualization.md]] for more usage information.
 

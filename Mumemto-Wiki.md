@@ -12,9 +12,9 @@ If you have any questions that aren't covered in this wiki, please submit a gith
 
 ## Table of Contents
 
-* [Installation](Installation.md)
-* [Quick Start](Quick-Start.md)
-* [Usage](Command-Line-Parameters.md)
-* [Input and Output formats](Input-and-Output-formats.md)
-* [Downstream Modules](Subcommands.md)
-* [FAQ](FAQ.md)
+* [[Installation|Installation.md]]
+* [[Quick Start|Quick-Start.md]]
+* [[Usage|Command-Line-Parameters.md]]
+* [[Input and Output formats|Input-and-Output-formats.md]]
+* [[Downstream Modules|Subcommands.md]]
+* [[FAQ|FAQ.md]]
