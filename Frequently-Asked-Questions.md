@@ -1,7 +1,5 @@
 <img src="https://raw.githubusercontent.com/vikshiv/mumemto/refs/heads/main/img/polaroid_tattoo.png" alt="logo" width="290" align="left" style="padding-right: 20px"/>
 
-# Frequently Asked Questions
-
 ## How do I run mumemto?
 To get started, pass in sequences as position arguments:
 ```sh
