@@ -1,4 +1,4 @@
-# [[Home|Mumemto-Wiki]]
+# [[Home|Home]]
 # [[Installation|Installation]]
 # [[Quick Start|Quick-Start]]
 # [[Usage|Command-Line-Parameters]]
