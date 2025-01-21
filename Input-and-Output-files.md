@@ -10,6 +10,10 @@ mumemto -i filelist.txt
 
 We recommend each FASTA file contain a single sequence. If multiple sequences are present, they will be concatenated together. If there are multiple chromosomes in each assembly, we recommend splitting each chromosome into a seperate FASTA and running mumemto on each chromosome separately.
 
+> [!NOTE]
+> We highly recommend removing Ns from the input sequences. They could **potentially** appear as multi-MUMs in certain cases. This would likely not affect results, however it may appear in visualizations as an unintended synteny block.
+
+
 # Output files
 
 The main output of `mumemto` is the `*.mums` (or `*.mems`) file. A `*.lengths` is also produced, defining the order of sequences in the outputs, and also including the length of each input sequence.
