@@ -21,7 +21,12 @@ Important flags to note:
 
 - `--no-coll-block`: this flag will turn of collinear blocking. Blocking groups consecutive multi-MUMs that are collinear into a synteny block and plots this as a single block. This singificantly reduces rendering overhead in many cases. However, this may remove multi-MUMs in some cases (though these may be spurious anyways). Turning off collinear blocking may make `--interactive` mode prohibitively slow. 
 
-- `--max-gap-len`, the maximum gap length allowable between collinear multi-MUMs to consider them a single block. By default this is calculated such that the gap between multi-MUMs is less than a pixel in the rendered plot.
+- `--max-gap-len`: the maximum gap length allowable between collinear multi-MUMs to consider them a single block. By default this is calculated such that the gap between multi-MUMs is less than a pixel in the rendered plot.
+
+- [*new in v1.2*] `--mode`: one of three options for visualization mode. `normal` concatenates any sequences in an input FASTA file into a single row. `delineated` adds separators between contigs/sequences in the original FASTA to separate distinct sequences along the row. `gapped` will split the visualization into multiple windows (similar to the plot in the README), aligning corresponding sequences in a FASTA. **This is particular useful for chromosome-split visualizations of full assemblies**
+
+> [!NOTE]
+> `--mode gapped` only works if the number of sequences is identical in each input FASTA. We recommend ordering the chromosomes, one per sequence entry, in the same order in each FASTA if you run `mumemto` on full assemblies. This will result in orderly chromosome-split visualization of the entire pangenome.
 
 
 ## Convert
