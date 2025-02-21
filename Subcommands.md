@@ -24,12 +24,21 @@ Important flags to note:
 - `--max-gap-len`, the maximum gap length allowable between collinear multi-MUMs to consider them a single block. By default this is calculated such that the gap between multi-MUMs is less than a pixel in the rendered plot.
 
 
-## Coverage
-This module computes the multi-MUM coverage over each input sequence. To run, pass in the output prefix:
+## Convert
+This module converts between `*.mum` and `*.bumbl` (a binary format) files. See [[Input and Output Files|Input-and-Output-files]] for more info on filetypes. `mumemto convert` can be run as follows:
 ```sh
-mumemto coverage -i <output-prefix>
+### convert to binary format (by default [prefix].bumbl)
+mumemto convert -m [prefix].mums
+### convert back to human-readable
+mumemto convert -b [prefix].bumbl > [prefix].mums # or | less
 ```
-This outputs a coverage (as a percentage of sequence length) of _non-overlapping_ multi-MUMs. i.e. a position covered by multiple multi-MUMs is counted only once.
+
+## Collinear
+This module computes collinear blocks for a set of multi-MUMs. It takes either `*.mums` or `*.bumbl` input, and stores the collinear blocks a new output file, as an annotation:
+```sh
+mumemto collinear -m [prefix].mums -o blocked.mums
+```
+In `*.mums` format, the collinear annotations are added as a new column, indicating for each multi-MUM row, which block it belongs to. If a multi-MUM row is annotated with "-", it is "non-collinear", and is omitted from visualization and other downstream analyses. The parameters for determining collinear blocks can be changed here, and saved blocks are used in other modules (rather than re-computing).
 
 ## Inversions
 Mumemto can also identify large inversion polymorphisms present in the dataset using multi-MUM blocks. This is accomplished by identifying collinear blocks of multi-MUMs that are in reverse order on the opposite strand. 
@@ -44,3 +53,12 @@ mumemto inversion -i <output-prefix>
 The output lists the approximate start and end offsets of the inversion region. These are _approximate_ as they correspond to the first and last multi-MUM present in the inverted region, which may be a few bases off from the true corrdinates. 
 
 If the assemblies represent ordered and oriented contigs using a reference-based scaffolder like [RagTag](https://github.com/malonge/RagTag), mumemto can report inversions that are close to the boundary of contig breakpoints (potentially indicating incorrect orientation). To do this, pass a list of paths to the `*.agp` output file with ` --agp-filelist`, that defines the order of contigs (assuming the input sequence is concatenated in the same order, with or without N gaps). Also, pass in the chromosome number `--chr` (indicating which part of the `*.agp` file to use).
+
+## Coverage
+This module computes the multi-MUM coverage over each input sequence. To run, pass in the output prefix:
+```sh
+mumemto coverage -i <output-prefix>
+```
+This outputs a coverage (as a percentage of sequence length) of _non-overlapping_ multi-MUMs. i.e. a position covered by multiple multi-MUMs is counted only once.
+
+
