@@ -30,6 +30,9 @@ A `*.bumbl` file is a binary version of a `*.mum` file. It contains all the same
 
 It can be converted to a human-readable format using `mumemto convert -b <prefix>.bumbl > out.mums`, or piped into less for quick inspection. This is similar to converting between `sam` and `bam` files. 
 
+> [!NOTE]
+> Using the `convert` module will result in multi-MUMs sorted by position in the first sequence. This is often useful for collinear blocking as well, and is the default. 
+
 ### `*.mems` file
 If more than one occurence of match is allowed per sequence (`-f` > 1), then a `*.mems` file is generated. It has a similar format:
 ```sh
